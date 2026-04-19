@@ -1,0 +1,1 @@
+Bienvenida al proyecto EduTools, visión general y links rápidos a las otras secciones.
