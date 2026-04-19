@@ -1,0 +1,1 @@
+Aquí detallamos la arquitectura (Django/Angular) que hablamos hoy
