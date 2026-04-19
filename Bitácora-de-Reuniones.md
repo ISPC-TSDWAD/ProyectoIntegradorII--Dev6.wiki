@@ -20,8 +20,8 @@ Temas tratados: Configuración de entornos locales, creación del repositorio or
 
 Decisiones Técnicas: Se confirma el uso de Angular 18 y Django 6. Uso de GitFlow (rama develop).
 
-Tareas Asignadas: * Setup inicial (Jonathan G. - Concluido).
+Tareas Asignadas: * Setup inicial (Concluido).
 
-Diseño de BD y Seguridad (Roni D. y Alejandro C. - En proceso).
+Diseño de BD y Seguridad (En proceso).
 
 Documentación Wiki (Equipo - En proceso).
