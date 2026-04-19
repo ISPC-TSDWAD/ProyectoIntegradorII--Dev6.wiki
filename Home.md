@@ -5,7 +5,7 @@ Este espacio centraliza toda la documentación técnica, decisiones de diseño y
 ## 📌 Secciones Principales
 * [[Bitácora de Reuniones]]: Registro formal de cada encuentro (Actas).
 * [[Arquitectura del Sistema]]: Detalle técnico del stack (Django, Angular, MySQL).
-* [[Product Discovery]]
+[[Product Discovery]]
 
 ---
 **Docente:** Ing. y Prof. Dianela Accietto
