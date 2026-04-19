@@ -2,12 +2,10 @@
 
 ## Acta N° 01: Selección del Pain Point
 * **Fecha:** 02/04/2026
-* **Participantes:** Equipo Completo.
-* **Resumen:** Se analizaron fricciones en el proceso de maquetación y se seleccionó **EduTools** por su alto impacto.
-* **Documento relacionado:** [[Product Discovery]]
+* **Resumen:** Análisis de fricciones en el proceso de maquetación. Selección de EduTools.
+* **Documento:** [[Product Discovery]]
 
 ## Acta N° 02: Kick-off y Setup Técnico
 * **Fecha:** 19/04/2026
-* **Participantes:** Equipo Completo.
-* **Resumen:** Puesta en marcha del repo e integración de tecnologías. Se validó la conexión exitosa entre Angular, Django y MySQL.
-* **Documento relacionado:** [[Arquitectura del Sistema]]
+* **Resumen:** Configuración de repositorios y validación de conexión Angular-Django-MySQL.
+* **Documento:** [[Arquitectura del Sistema]]
