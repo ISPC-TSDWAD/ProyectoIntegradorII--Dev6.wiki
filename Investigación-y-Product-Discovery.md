@@ -1,0 +1,1 @@
+Aquí ponemos los "Pain Points" y lo que descubramos del CSS de Canvas
