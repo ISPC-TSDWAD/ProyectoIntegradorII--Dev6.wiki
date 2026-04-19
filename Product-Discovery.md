@@ -1,0 +1,1 @@
+Análisis de Pain Points y solución propuesta.
