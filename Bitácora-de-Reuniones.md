@@ -25,3 +25,12 @@ Tareas Asignadas: * Setup inicial (Concluido).
 Diseño de BD y Seguridad (En proceso).
 
 Documentación Wiki (Equipo - En proceso).
+
+### Acta N° 03: Avances FrontEnd
+* **Fecha:** 22/04/2026
+* **Resumen:** Extracción de Hojas de Estilo de la plataforma LMS - Pruebas de funcionamiento 
+* **Asistentes:** Gonzalo Velasco - Daniela Salvo
+
+Extracción de Estilos: Se recuperaron con éxito las hojas de estilo (CSS) de Canvas LMS, procesadas a través de la herramienta Design Plus.
+
+Testing: Se ejecutaron pruebas de funcionamiento iniciales para validar la herencia de estilos en el nuevo entorno.
