@@ -14,3 +14,15 @@ Este espacio centraliza toda la documentación técnica, decisiones de diseño y
 ---
 **Docente:** Ing. y Prof. Dianela Accietto  
 **Equipo:** Jonathan Guillén, Gonzalo Velasco, Alejandro Corvalán, Gerardo Romero, Daniela Salvo y Roni Duncan Gonzales Martínez.
+
+---
+### 📌 Ev5 - 21/09/2026 - Roni Gonzales / DuncanMartinez
+
+**Rama:** `feature/roni-gonzales`
+**Commit evidencia:** `APORTE_RONI_EV5.md` - visible como `DuncanMartinez now` en GitHub
+**Ceremonia Planning Poker:** 
+- Issue: [Ceremonia - Planning Poker - Evidencia 5 - Sprint 1](poné acá el link del Issue)
+- Comentario individual: HU01=5 puntos, HU02=3 puntos. Voto realizado el 21/09/2026
+- Captura herramienta Planning Poker: [pendiente adjuntar]
+
+**Estado:** Listo para revisión del 22/09 - Sprint 1
